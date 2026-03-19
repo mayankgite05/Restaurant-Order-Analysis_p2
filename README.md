@@ -135,7 +135,7 @@ SELECT category, AVG(price) AS avg_price
 FROM menu_items
 GROUP BY category;
 ```
-1. **VCombine menu_items and order_details tables into a single table.**:
+1. **Combine menu_items and order_details tables into a single table.**:
 ```sql
 SELECT *FROM order_details od LEFT JOIN menu_items mi
 ON od.item_id = mi.menu_item_id;
