@@ -141,7 +141,7 @@ SELECT *FROM order_details od LEFT JOIN menu_items mi
 ON od.item_id = mi.menu_item_id;
 ```
 
-2. **FWhat were the least and the most ordered items? What categories were they in?**:
+2. **What were the least and the most ordered items? What categories were they in?**:
 ```sql
 SELECT item_name, COUNT(order_details_id) AS num_purchases
 FROM order_details od LEFT JOIN menu_items mi
